@@ -16,3 +16,7 @@ Welcome to the XIAOMENG wiki!
 👍🏻 [下载链接](https://github.com/HANG-XM/XIAOMENG/releases)
 ## 问题反馈
 👍🏻 [反馈链接](https://github.com/HANG-XM/XIAOMENG/issues)
+
+方式：点击链接↑-点击new_issue-在Add a title输入问题标题-在Add a description的write输入问题详情-点击Submit new issue
+
+👍🏻 具体操作；[操作教程](https://github.com/HANG-XM/XIAOMENG/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98#%E5%8F%8D%E9%A6%88%E6%93%8D%E4%BD%9C)
