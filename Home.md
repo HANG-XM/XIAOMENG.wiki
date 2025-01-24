@@ -16,13 +16,12 @@ Welcome to the XIAOMENG wiki!
 ## 小梦下载
 👍🏻 [下载链接](https://github.com/HANG-XM/XIAOMENG/releases)
 ## 问题反馈
-👍🏻 [反馈链接](https://github.com/HANG-XM/XIAOMENG/issues)
+👍🏻 [反馈链接](https://github.com/HANG-XM/XIAOMENG/issues/new?template=Blank+issue)
 
       方式：
       ① 点击链接↑
-      ② 点击new_issue
-      ③ 在Add a title输入问题标题
-      ④ 在Add a description的write输入问题详情
-      ⑤ 点击Submit new issue
+      ② 在Add a title输入问题标题
+      ③ 在Add a description的write输入问题详情
+      ④ 点击Submit new issue
 
 👍🏻 具体操作；[操作教程](https://github.com/HANG-XM/XIAOMENG/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98#%E5%8F%8D%E9%A6%88%E6%93%8D%E4%BD%9C)
