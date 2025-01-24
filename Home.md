@@ -6,6 +6,7 @@ Welcome to the XIAOMENG wiki!
 - 常见问题：经常被提出来的问题
 - 功能问题：小梦功能问题信息
 - 框架问题：框架问题信息
+-- [框架分享](https://github.com/HANG-XM/XIAOMENG/wiki/%E6%A1%86%E6%9E%B6%E9%97%AE%E9%A2%98#%E6%A1%86%E6%9E%B6%E8%BF%9E%E6%8E%A5)
 - 开发信息：开发时相关信息
 - 数据信息：游玩相关数据显示
 - 更新记录：
